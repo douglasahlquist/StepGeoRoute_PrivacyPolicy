@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StepGeoRoute support</title>
+<meta name="description" content="Support for StepGeoRoute, the iPhone app that tracks your steps against a yearly goal and tells you what each day needs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d151c);--ink:light-dark(#14212b,#e6edf2);--soft:light-dark(#53636f,#a3b3bf);--rule:light-dark(#dde4e9,#24323d);--teal:light-dark(#11866f,#3fe0c0);--card:light-dark(#f4f8f9,#15212b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--teal)}
+.top{background:#0b1e2d;color:#eaf3f6;padding:clamp(32px,6vw,64px) max(5vw,16px)}
+.wrap{max-width:760px;margin:0 auto}
+.app{display:flex;align-items:center;gap:18px}
+.app svg{width:84px;height:84px;flex:none}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800}
+.sub{margin:6px 0 0;color:#9fd8cf;font-size:18px}
+.lead{margin:22px 0 0;font-size:19px;color:#d6e6ea;max-width:40em}
+main{padding:clamp(24px,4vw,48px) max(5vw,16px) 64px}
+h2{font-size:24px;line-height:1.2;margin:36px 0 10px;font-weight:800}
+.card{background:var(--card);border-radius:16px;padding:18px 20px}
+.mail{font-size:22px;font-weight:600}
+ul{padding-left:1.2em}li{margin:6px 0}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--rule);color:var(--soft);font-size:15px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="app">
+      <svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="225" fill="#0b1e2d" stroke="#3fe0c0" stroke-width="28"/><g stroke="#3fe0c0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="78"><polyline points="562,402 636,518 732,466"/><polyline points="562,402 490,650"/><polyline points="556,422 448,522 372,596"/><polyline points="490,650 602,768 670,902 738,902"/><polyline points="490,650 418,790 314,866 286,842"/></g><circle cx="582" cy="258" r="78" fill="#3fe0c0"/></svg>
+      <div>
+        <h1>StepGeoRoute</h1>
+        <p class="sub">Support · <a href="features.html" style="color:#9fd8cf">See all features</a></p>
+      </div>
+    </div>
+    <p class="lead">StepGeoRoute tracks your steps against a goal for the whole year and tells you exactly how many steps each day needs to get there. Your steps, routes and settings stay on your iPhone.</p>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <h2>Contact us</h2>
+    <div class="card">
+      <p style="margin:0 0 6px">Questions, problems or ideas? Email us and we'll get back to you.</p>
+      <p class="mail" style="margin:0"><a href="mailto:support@communication.io">support@communication.io</a></p>
+    </div>
+
+    <h2>Common questions</h2>
+    <ul>
+      <li><b>My step count differs from another app.</b> StepGeoRoute reads your steps from Apple Health. In the app's Settings you can choose "Highest device each hour" and "Add steps I enter in Health" to count every step your iPhone, Apple Watch and manual entries recorded.</li>
+      <li><b>Distance looks too long or short.</b> Distance is your steps times your step length. Set your step length in the app's Settings › Walking.</li>
+      <li><b>Routes aren't recorded.</b> Set location access to "Always" in iOS Settings › Privacy &amp; Security › Location Services › StepGeoRoute.</li>
+      <li><b>Steps are missing.</b> Check that StepGeoRoute may read Steps in iOS Settings › Health › Data Access &amp; Devices.</li>
+    </ul>
+
+    <h2>Privacy</h2>
+    <p>Your data stays on your iPhone. Read the full <a href="privacy.html">privacy policy</a>.</p>
+
+    <footer>StepGeoRoute · Communication.IO · <a href="features.html">Features</a> · <a href="privacy.html">Privacy policy</a></footer>
+  </div>
+</main>
+</body>
+</html>

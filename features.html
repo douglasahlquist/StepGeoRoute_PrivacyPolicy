@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StepGeoRoute features</title>
+<meta name="description" content="StepGeoRoute for iPhone: your whole step history from Apple Health, charts by year, month, week, day and hour, and the exact number of steps each day needs to reach your yearly goal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  everyday product page: confident, specific, no hype
+   IDEA   the app's own screen: night-navy ground, teal for the app, orange for the number that matters
+   PICTURE two real screens of the app, tilted apart like phones laid on a table
+   COLOUR navy #0b1e2d field, teal #3fe0c0, orange #ff9a3c, white page below
+   TYPE   Inter 800 + Inter
+   LAYOUT navy band: pitch left, phones right; below, feature rows of short text in a two-column grid */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d151c);--ink:light-dark(#14212b,#e6edf2);--soft:light-dark(#53636f,#a3b3bf);--rule:light-dark(#dde4e9,#24323d);--teal:light-dark(#11866f,#3fe0c0);--orange:light-dark(#c25e05,#ff9a3c);--card:light-dark(#f4f8f9,#15212b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--teal)}
+img{max-width:100%;height:auto;display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:#0b1e2d;color:#eaf3f6;padding:clamp(28px,5vw,56px) max(5vw,16px) 0;overflow:hidden}
+.wrap{max-width:1120px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;font-size:16px}
+nav .app{display:flex;align-items:center;gap:10px;font-weight:800;color:#fff;margin-right:auto;text-decoration:none}
+nav .app svg{width:36px;height:36px}
+nav a{color:#9fd8cf;text-decoration:none}
+nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:clamp(28px,5vw,56px)}
+.pitch{padding-bottom:clamp(32px,5vw,64px)}
+h1{font-size:clamp(36px,5.5vw,56px);line-height:1.05;letter-spacing:-.02em;margin:0 0 18px;font-weight:800;text-wrap:balance}
+.lead{font-size:clamp(18px,2vw,21px);color:#d6e6ea;margin:0 0 22px;max-width:30em}
+.big{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;background:#13283a;border-radius:18px;padding:14px 18px;max-width:30em}
+.big b{font-size:clamp(30px,4vw,40px);color:#ff9a3c;font-weight:800;line-height:1;white-space:nowrap}
+.big span{color:#d6e6ea;font-size:16px}
+.soon{margin:20px 0 0;color:#3fe0c0;font-weight:600}
+.phones{position:relative;display:flex;justify-content:center;align-items:flex-start;padding-bottom:64px}
+.phones figure{margin:0;width:min(46%,250px);flex:none;border-radius:34px;padding:9px;background:#1a1d22;border:2px solid #4a525c;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.phones img{border-radius:26px}
+.phones figure:first-child{transform:rotate(-5deg) translateY(28px);z-index:2;margin-right:-26px}
+.phones figure:last-child{transform:rotate(5deg) translateY(56px)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.pitch{padding-bottom:8px}.phones{padding-bottom:56px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="Site">
+      <a class="app" href="index.html"><svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="225" fill="#0b1e2d" stroke="#3fe0c0" stroke-width="28"/><g stroke="#3fe0c0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="78"><polyline points="562,402 636,518 732,466"/><polyline points="562,402 490,650"/><polyline points="556,422 448,522 372,596"/><polyline points="490,650 602,768 670,902 738,902"/><polyline points="490,650 418,790 314,866 286,842"/></g><circle cx="582" cy="258" r="78" fill="#3fe0c0"/></svg>StepGeoRoute</a>
+      <a href="features.html" aria-current="page">Features</a>
+      <a href="index.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <div class="hero">
+      <div class="pitch">
+        <h1>Know exactly what today needs.</h1>
+        <p class="lead">Set one step goal for the whole year. StepGeoRoute reads every step your iPhone and Apple Watch have recorded and tells you how many steps each day needs to get there.</p>
+        <div class="big"><b>15,814</b><span>steps a day to reach the 2026 goal, updated as you walk</span></div>
+        <p class="soon">Coming soon for iPhone</p>
+      </div>
+      <div class="phones">
+        <figure><img src="images/activity-record.jpg" width="640" height="1314" alt="The Activity Record: monthly distance bars for 2026, green where the goal was met, and the steps per day needed to reach the year goal."></figure>
+        <figure><img src="images/goals.jpg" width="640" height="1391" alt="The Goals screen: steps left this year, days left and what each day now needs."></figure>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+main{padding:clamp(32px,5vw,64px) max(5vw,16px) 64px}
+h2{font-size:clamp(26px,3vw,32px);line-height:1.15;letter-spacing:-.01em;margin:0 0 8px;font-weight:800}
+.intro{color:var(--soft);margin:0 0 26px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.f{background:var(--card);border-radius:20px;padding:20px 22px}
+.f h3{font-size:19px;margin:0 0 6px;font-weight:700}
+.f p{margin:0;font-size:16px}
+.f ul{margin:8px 0 0;padding-left:1.1em;font-size:16px}
+.f li{margin:3px 0}
+.hl{color:var(--orange);font-weight:600}
+.block{margin-top:clamp(40px,6vw,64px)}
+.privacy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.stays{border-left:4px solid var(--teal)}
+.leaves{border-left:4px solid var(--orange)}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--rule);color:var(--soft);font-size:15px;display:flex;flex-wrap:wrap;gap:8px 20px}
+@media(max-width:700px){.grid,.privacy{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+  <div class="wrap">
+    <h2>Your goal, one day at a time</h2>
+    <p class="intro">A year goal is easy to set and hard to follow. StepGeoRoute turns it into a number you can check mid-walk.</p>
+    <div class="grid">
+      <section class="f">
+        <h3>Steps per day to reach your goal</h3>
+        <p>The first line of the summary is the <span class="hl">number of steps you need today</span>, with how many are still to go. It's worked out from what's left and the days remaining: a big day lowers it, a short day raises it. From January to October it tracks this month's goal; in November and December, the year's.</p>
+      </section>
+      <section class="f">
+        <h3>Goals that fit your week</h3>
+        <ul>
+          <li>One goal for the year, 3,650,000 steps to start, or any number you choose</li>
+          <li>Fixed targets for the days you know, like 5,000 on Sundays; the other days share the rest</li>
+          <li>Optional goals for individual months</li>
+          <li>A Goals tab with what's left this year, month, week and today</li>
+        </ul>
+      </section>
+      <section class="f">
+        <h3>Every step you've ever taken</h3>
+        <p>StepGeoRoute imports your whole step history from Apple Health, back to the first step, hour by hour. Bar charts by year, month, week, day and hour show steps, distance or calories. Tap a bar for its total; tap again to open the level below.</p>
+      </section>
+      <section class="f">
+        <h3>Green when you're on track</h3>
+        <p>Bars turn green when a period met its goal. For the month, week or day you're in, they turn green as soon as you're on track: your steps so far reach the goal up to today.</p>
+      </section>
+      <section class="f">
+        <h3>Live while you walk</h3>
+        <p>The Activity Record updates every few seconds while it's open, using your iPhone's step counter alongside Apple Health. You choose how often in Settings.</p>
+      </section>
+      <section class="f">
+        <h3>Counts every step</h3>
+        <p>When your iPhone and Apple Watch both count the same walk, StepGeoRoute can keep the higher count each hour. Steps you add yourself in Health, like a treadmill session, can count in full.</p>
+      </section>
+      <section class="f">
+        <h3>Distance and calories</h3>
+        <p>Distance comes from your steps and your step length, in miles or kilometers. Calories use your weight, and the app asks for it once a week so the estimate stays accurate.</p>
+      </section>
+      <section class="f">
+        <h3>Your routes on a map</h3>
+        <p>StepGeoRoute records where you walk in the background and draws today's route on a map.</p>
+      </section>
+      <section class="f">
+        <h3>Easy to read</h3>
+        <p>Large text by default, with five sizes to choose from. Light and dark mode are one tap away in the header of every screen.</p>
+      </section>
+      <section class="f">
+        <h3>At most two ads a day</h3>
+        <p>Ads are full-screen, at least an hour apart, and only when you switch screens. After 30 days you can remove them with a one-time purchase.</p>
+      </section>
+    </div>
+
+    <section class="block">
+      <h2>Private by design</h2>
+      <p class="intro">No account, no sign-in, no servers of ours.</p>
+      <div class="privacy">
+        <div class="f stays">
+          <h3>Stays on your iPhone</h3>
+          <p>Your steps, Health data, routes, weight and goals. They're never sent to us, and never used for ads.</p>
+        </div>
+        <div class="f leaves">
+          <h3>Leaves your iPhone</h3>
+          <p>Crash reports to Apple, if you share analytics with developers, and the device and ad data Google uses to show ads. Read the <a href="privacy.html">privacy policy</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>StepGeoRoute · Communication.IO</span>
+      <a href="index.html">Support</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:support@communication.io">support@communication.io</a>
+    </footer>
+  </div>
+</main>
+</body>
+</html>
