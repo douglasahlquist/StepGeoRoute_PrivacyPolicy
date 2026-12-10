@@ -1,0 +1,119 @@
+STEPGEOROUTE PRIVACY POLICY
+Effective December 10, 2026
+
+SUMMARY
+
+Your steps, routes, weight and settings stay on your iPhone. We don't
+collect them, and the app has no account or sign-in. Only two things leave
+the phone: crash reports Apple collects if you allow it, and the data Google
+uses to show up to two ads a day.
+
+This policy covers the StepGeoRoute app for iPhone ("the app"), made by
+Communication.IO ("we"). It explains what the app uses, where that
+information is kept, and the two cases in which anything leaves your phone.
+
+
+1. EVERYTHING THE APP USES STAYS ON YOUR IPHONE
+
+The app keeps all of its information in its own storage on your iPhone.
+None of it is sent to us: we run no servers for the app, there is no
+account, and we can't see your data.
+
+  - Step history, read from Apple Health and kept hour by hour for the
+    charts.
+  - Locations recorded while you walk, used to draw your routes on the map.
+  - Weight entries you save, used to estimate calories.
+  - Goals and settings: year, month and weekday targets, step length,
+    units, text size and similar choices.
+  - A daily ad count, so the app never shows more than two ads a day.
+
+
+2. APPLE HEALTH DATA IS READ ONLY AND NEVER SHARED
+
+With your permission, the app reads your step count from Apple Health. It
+doesn't write anything to Health. Health data is used only to show your
+steps, distance, calories and goals inside the app.
+
+Health data is never used for advertising or marketing, never given to
+Google or any other company, and never leaves your iPhone through the app.
+
+
+3. LOCATION IS USED ONLY TO DRAW YOUR ROUTES
+
+With your permission, the app records your location, including in the
+background, so it can map where you walked. Locations are stored on your
+iPhone and are not shared with us, Google or anyone else. The ad service
+does not receive your GPS location from the app.
+
+You can change location access any time in iOS Settings > Privacy &
+Security > Location Services > StepGeoRoute.
+
+
+4. WHAT APPLE RECEIVES
+
+  - Crash reports and diagnostics: if you turn on "Share With App
+    Developers" in iOS Settings > Privacy & Security > Analytics &
+    Improvements, Apple collects crash reports and shares them with us.
+    They describe what went wrong in the app, not your steps or locations.
+  - Purchases: the optional "Remove ads" purchase is processed by Apple.
+    We never receive your payment details.
+
+Apple's privacy policy: https://www.apple.com/legal/privacy/
+
+
+5. ADS ARE SHOWN BY GOOGLE ADMOB
+
+The app shows at most two full-screen ads a day, provided by Google AdMob.
+To show and measure ads, limit how often they appear and prevent fraud,
+Google's software in the app may collect:
+
+  - device identifiers, including Apple's advertising identifier only if
+    you allow tracking
+  - your IP address, from which Google may estimate a general location
+  - information about your device and the app
+  - how you interact with ads, and diagnostic information
+
+The app never gives Google your steps, Health data, routes, weight or
+goals.
+
+If you say no to "Allow tracking", you still see ads, but they aren't
+personalized. In the European Economic Area, the UK and Switzerland, a
+consent form asks for your choice before any ads are requested.
+
+Google's privacy policy: https://policies.google.com/privacy
+How Google uses information from apps that use its services:
+https://policies.google.com/technologies/partner-sites
+
+
+6. YOUR CHOICES AND DELETING YOUR DATA
+
+  - Ads: buy "Remove ads" in the app's Settings to stop ads, and the ad
+    requests to Google with them.
+  - Tracking: change it any time in iOS Settings > Privacy & Security >
+    Tracking.
+  - Ad consent: where the consent form applies, change your choice in the
+    app under Settings > Ads > Ad privacy choices.
+  - Health and location: turn access off in iOS Settings at any time.
+  - Deleting your data: deleting the app removes everything it stored.
+    Your steps stay in Apple Health, which you manage in the Health app.
+
+Because we hold none of your data, there is nothing for us to export or
+delete on request. For the ad data Google holds, use the controls in
+Google's privacy policy.
+
+
+7. CHILDREN
+
+The app is not directed at children under 13, and we don't knowingly
+collect information from them.
+
+
+8. CHANGES TO THIS POLICY
+
+If the app starts using information in a new way, we will update this
+policy and its effective date before that version of the app is released.
+
+
+9. CONTACT
+
+Questions about privacy or this policy: support@communication.io
